@@ -38,6 +38,7 @@
        77   IND-ON                        PIC 1  VALUE B"1".
        01   WS-INDICATORS.
              05 IN03                      PIC 1  INDIC 03.
+             05 IN04                      PIC 1  INDIC 04.
              05 IN70                      PIC 1  INDIC 70.
              05 IN71                      PIC 1  INDIC 71.
              05 IN72                      PIC 1  INDIC 72.
@@ -62,6 +63,10 @@
             MOVE IND-OFF TO IN72 OF WS-INDICATORS
             MOVE IND-OFF TO IN73 OF WS-INDICATORS
             MOVE IND-OFF TO IN74 OF WS-INDICATORS
+            IF IN04 OF WS-INDICATORS = IND-ON
+              PERFORM SHOWJOBPROMPT
+              MOVE IND-OFF TO IN04 OF WS-INDICATORS
+            END-IF.
             IF SFROMFILE OF RMAINSCR-I = SPACES
               MOVE IND-ON TO IN71 OF WS-INDICATORS
             END-IF.
@@ -96,3 +101,6 @@
             ELSE
                CALL 'MSFL'
             END-IF.
+       SHOWJOBPROMPT.
+            CALL 'JOBPROMPT' USING SJOBNAME  OF RMAINSCR-I
+                                   SJOBNBR   OF RMAINSCR-I.

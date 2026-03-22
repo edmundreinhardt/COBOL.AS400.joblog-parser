@@ -23,6 +23,7 @@
      A                                      INDARA
      A                                      PRINT
      A                                      CF03(03)
+     A                                      CF04(04)
      A                                      HELP(01)
      A          R RMAINSCR
      A*%%TS  SD  20111228  020813  TMS         REL-V5R3M0  5722-WDS
@@ -71,7 +72,7 @@
      A                                        CONNECTION WITH THE SOFTWARE
      A                                        OR THE USE OR OTHER DEALINGS
      A                                        IN THE SOFTWARE.'
-     A                                 22  3'F3=Exit'
+     A                                 22  3'F3=Exit  F4=Prompt'
      A                                  3 25' '
      A                                      DSPATR(HI)
      A                                      DSPATR(UL)

@@ -1,0 +1,22 @@
+{
+  "version": "0.0.1",
+  "description": "AS/400 Job Log Parser - Extract, parse, and display job log information from spooled files",
+  "objlib": "&CURLIB",
+  "curlib": "&CURLIB",
+  "preUsrlibl": [],
+  "postUsrlibl": [],
+  "setIBMiEnvCmd": [],
+  "repository": "https://github.com/devsoftprog/AS400.joblog-parser",
+  "license": "MIT",
+  "includePath": [
+    "src/cbl",
+    "src/dds",
+    "src/rpgle",
+    "src/clp"
+  ],
+  "extensions": {
+    "tobi": {
+      "buildCommand": "makei build"
+    }
+  }
+}
